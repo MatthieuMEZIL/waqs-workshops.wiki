@@ -1,0 +1,1 @@
+This project exposes workshops to learn how to use [WAQS](https://github.com/MatthieuMEZIL/waqs/wiki).
