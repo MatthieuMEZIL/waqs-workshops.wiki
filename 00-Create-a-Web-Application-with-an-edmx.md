@@ -57,4 +57,4 @@ Finally select tables you want to work with: Customers, Employees, InvoiceDetail
 
 Now that you have your entity data model, you are ready to use WAQS.
 
-Your solution should be the same than [this one](https://github.com/MatthieuMEZIL/waqs-workshops/tree/master/Workshop0).
+Your solution should be the same than [this one](https://github.com/MatthieuMEZIL/waqs-workshops/tree/master/Workshop00).
