@@ -80,104 +80,7 @@ Then update the class to use this code:
 **Note that WAQS asynchronous LINQ, the FirstOrDefault method (as any other scalar methods) does not run the query as it does on "standard" LINQ. You have to use ExecuteAsync then.**  
 We will see in a future workshop why it's more interesting with this way.
 
-Now in CustomerWindow.xaml, replace the default Grid by this code:  
-
-    <Grid>
-        <Grid.RowDefinitions>
-            <RowDefinition />
-            <RowDefinition Height="Auto" />
-        </Grid.RowDefinitions>
-        <Grid Margin="5">
-            <Grid.RowDefinitions>
-                <RowDefinition />
-                <RowDefinition />
-                <RowDefinition />
-                <RowDefinition />
-                <RowDefinition />
-                <RowDefinition />
-                <RowDefinition />
-                <RowDefinition />
-            </Grid.RowDefinitions>
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="Auto" />
-                <ColumnDefinition />
-            </Grid.ColumnDefinitions>
-            <TextBlock VerticalAlignment="Center" 
-                       Margin="5"
-                       Text="Company name" />
-            <TextBox Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.CompanyName}" />
-            <TextBlock Grid.Row="1"
-                       Margin="5"
-                       VerticalAlignment="Center"
-                       Text="Contact title" />
-            <TextBox Grid.Row="1"
-                     Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.ContactTitle}" />
-            <TextBlock Grid.Row="2"
-                       Margin="5"
-                       VerticalAlignment="Center"
-                       Text="Contact name" />
-            <TextBox Grid.Row="2"
-                     Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.ContactName}" />
-            <TextBlock Grid.Row="3"
-                       Margin="5"
-                       VerticalAlignment="Center"
-                       Text="Address" />
-            <TextBox Grid.Row="3"
-                     Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.Address}" />
-            <TextBlock Grid.Row="4"
-                       Margin="5"
-                       VerticalAlignment="Center"
-                       Text="City" />
-            <TextBox Grid.Row="4"
-                     Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.City}" />
-            <TextBlock Grid.Row="5"
-                       Margin="5"
-                       VerticalAlignment="Center"
-                       Text="Region" />
-            <TextBox Grid.Row="5"
-                     Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.Region}" />
-            <TextBlock Grid.Row="6"
-                       Margin="5"
-                       VerticalAlignment="Center"
-                       Text="Postal code" />
-            <TextBox Grid.Row="6"
-                     Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.PostalCode}" />
-            <TextBlock Grid.Row="7"
-                       Margin="5"
-                       VerticalAlignment="Center"
-                       Text="Country" />
-            <TextBox Grid.Row="7"
-                     Grid.Column="1"
-                     VerticalAlignment="Center"
-                     Text="{Binding Customer.Country}" />
-        </Grid>
-        <StackPanel Grid.Row="1" 
-                    Orientation="Horizontal" 
-                    HorizontalAlignment="Right">
-            <Button Content="Save"
-                    Width="50"
-                    Margin="5"
-                    Command="{Binding SaveCommand}" />
-            <Button Content="Cancel"
-                    Width="50"
-                    Margin="5"
-                    Command="{Binding CancelCommand}" />
-        </StackPanel>
-    </Grid>
+Now in CustomerWindow.xaml, use [this xaml](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop02/WAQSWorkshopClient/CustomerWindow.xaml).  
 
 In the MainWindowViewModel, add a command to edit a customer  
 
@@ -196,33 +99,8 @@ In the MainWindowViewModel, add a command to edit a customer
         }
     }
 
-Then in the MainWindow, add a button Refresh and add an edit button in the ListBox ItemTemplate  
+Then in the MainWindow, [add a Refresh button and add an edit button in the ListBox ItemTemplate](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop02/WAQSWorkshopClient/MainWindow.xaml).  
 
-    <Grid>
-        <Grid.RowDefinitions>
-            <RowDefinition Height="Auto" />
-            <RowDefinition />
-        </Grid.RowDefinitions>
-        <Button x:Name="Refresh" 
-                Content="Refresh"
-                Height="20"
-                Click="RefreshClick"/>
-        <ListBox Grid.Row="1"
-                 ItemsSource="{Binding Customers}">
-            <ListBox.ItemTemplate>
-                <DataTemplate>
-                    <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="{Binding Name}" />
-                        <TextBlock Margin="5,0"
-                                   Text="{Binding TotalSpent}" />
-                        <Button Content="Edit"
-                                Command="{Binding DataContext.EditCommand, RelativeSource={RelativeSource AncestorType=Window}}"
-                                CommandParameter="{Binding}" />
-                    </StackPanel>
-                </DataTemplate>
-            </ListBox.ItemTemplate>
-        </ListBox>
-    </Grid>
 
 Last point, add this method to the MainWindow.xaml.cs. It will be called after clicking on the new Refresh button   
 
@@ -256,4 +134,7 @@ Then, on customerWindowViewModel instanciation, use the factory.
 
     var customerWindowViewModel = new CustomerWindowViewModel(_contextFactory(), ((CustomerInfo)c).Id, customerWindow);
 
-Here we are. you can now update your customer and save changes.
+Here we are. you can now update your customer and save changes.  
+
+
+Your solution should be similar to [this one](https://github.com/MatthieuMEZIL/waqs-workshops/tree/master/Workshop02).
