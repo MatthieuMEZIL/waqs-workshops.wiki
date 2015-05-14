@@ -243,6 +243,8 @@ For this, just add a factory in the MainWindowViewModel constructor and save it 
         _contextFactory = contextFactory;
     }
 
+_Don't worry about this new constructor parameter, it will be resolve by Unity._
+
 Then, on customerWindowViewModel instanciation, use the factory.  
 
     var customerWindowViewModel = new CustomerWindowViewModel(_contextFactory(), ((CustomerInfo)c).Id, customerWindow);
