@@ -1,8 +1,10 @@
-_Note that many pieces of code in this workshop are not good for an MVVP point of view. I assume it for the demo and I will show you in a future workshop how to refactoring this code to be in accordance with MVVM pattern._
+_Note that many pieces of code in this workshop are not good for an MVVP point of view. This is assumed for a pedagogic point of view and you will show you in a future workshop how to refactoring this code to be in accordance with MVVM pattern._
 
 In [the previous workshop](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/01-Querying-from-a-WPF-client-in-a-3-tiers-application), you saw how to query our entities from the client.  
 
-Now you will see how to save our changes.  
+Now you will see how to save your changes (with update only in this workshop).  
+
+![](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W02-04.png)  
 
 Create a new window CustomerWindow.  
 For this, right click on the client project / Add / Window...  
