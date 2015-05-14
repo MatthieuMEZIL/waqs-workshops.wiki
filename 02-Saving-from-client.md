@@ -73,6 +73,11 @@ Then update the class to use this code:
         }
     }
 
+**Saving changes is as easy as you probably expect it: as with Entity Framework, if your entity in link to a client context, its changes will be automatically tracked and you have nothing special to do for it.**
+
+**Note that WAQS asynchronous LINQ, the FirstOrDefault method (as any other scalar methods) does not run the query as it does on "standard" LINQ. You have to use ExecuteAsync then.**  
+We will see later that it's more interesting with this way.
+
 Now in CustomerWindow.xaml, replace the default Grid by this code:  
 
     <Grid>
@@ -231,7 +236,7 @@ Now you are almost done but you have a bug!
 Indeed, if you cancel a customer window and then save a new one, you will save the cancelled changes. 
 In the same way, if you open many customer windows and save one of them, you will also save the changes made in the other one.  
 
-To avoid this, the easiest way is to use a specific context per window.  
+**To avoid this, the easiest way is to use a specific context per window.**  
 
 For this, just add a factory in the MainWindowViewModel constructor and save it in a private field.  
 
