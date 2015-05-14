@@ -51,19 +51,7 @@ Then select the MainWindow as associated view and click on Initialize.
 Now you are ready to query your entities.  
 
 
-In MainWindow.xaml, replace the default Grid by this ListBox: 
-
-    <ListBox ItemsSource="{Binding Customers}">
-        <ListBox.ItemTemplate>
-            <DataTemplate>
-                <StackPanel Orientation="Horizontal">
-                    <TextBlock Text="{Binding CustomerName}" />
-                    <TextBlock Margin="5,0"
-                               Text="{Binding TotalSpent}" />
-                </StackPanel>
-            </DataTemplate>
-        </ListBox.ItemTemplate>
-    </ListBox>
+In MainWindow.xaml, use [this xaml](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop01/WAQSWorkshopClient/MainWindow.xaml).  
 
 In your ViewModel, add this code:  
 
