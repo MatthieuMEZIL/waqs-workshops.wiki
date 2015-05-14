@@ -23,6 +23,10 @@ After many seconds, you have your server ready to expose your entities.
 
 Now let’s work on the client.  
 
+We want to have this: a list of customer with the aggregation of their company name and contact name and the total they spent, order by this total.
+
+![](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W01-07.png)  
+
 Add a new WPF project into the solution.  
 Then right click on this project / WAQS / WPF Client Generation  
 
