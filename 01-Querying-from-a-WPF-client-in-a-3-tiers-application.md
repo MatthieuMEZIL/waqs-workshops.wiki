@@ -121,6 +121,7 @@ In order to avoid it you can use a nullable property or use this syntax:
                            }).ExecuteAsync();
     }
 
-Now, you can run it. You are able to querying our entities from the client.
+Now, you can run it. You are able to querying our entities from the client.  
+_BTW, note that it's faster with a SQL Server instance_
 
 At the end of this workshop, your solution should be the same than [this one](https://github.com/MatthieuMEZIL/waqs-workshops/tree/master/Workshop01).
