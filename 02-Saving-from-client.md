@@ -1,6 +1,6 @@
-In [the previous workshop](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/01-Querying-from-a-WPF-client-in-a-3-tiers-application), you 
+_Note that many pieces of code in this workshop are not good for an MVVP point of view. I assume it for the demo and I will show you in a future workshop how to refactoring this code to be in accordance with MVVM pattern._
 
-saw how to query our entities from the client.  
+In [the previous workshop](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/01-Querying-from-a-WPF-client-in-a-3-tiers-application), you saw how to query our entities from the client.  
 
 Now you will see how to save our changes.  
 
@@ -76,7 +76,7 @@ Then update the class to use this code:
 **Saving changes is as easy as you probably expect it: as with Entity Framework, if your entity in link to a client context, its changes will be automatically tracked and you have nothing special to do for it.**
 
 **Note that WAQS asynchronous LINQ, the FirstOrDefault method (as any other scalar methods) does not run the query as it does on "standard" LINQ. You have to use ExecuteAsync then.**  
-We will see later that it's more interesting with this way.
+We will see in a future workshop why it's more interesting with this way.
 
 Now in CustomerWindow.xaml, replace the default Grid by this code:  
 
