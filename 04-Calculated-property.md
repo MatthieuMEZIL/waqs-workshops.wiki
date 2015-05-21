@@ -77,7 +77,7 @@ _CustomerSpecifications_
 This business code won't be executed. It is just a model to write your business code.  
 **WAQS will analyze this code to generate the code you need in the different layers.**  
 
-**In order to use calculated properties, you need to use an extension method with a name starting with Get.**
+**In order to use calculated properties, you need to use an extension method with a name starting with Get and only one parameter.** (we will see later that this last assertion is not completely true).    
 
 Now, update solution generated code [as we did in the previous workspace](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/03-Edmx-Update).  
 
