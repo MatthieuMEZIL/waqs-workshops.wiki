@@ -35,7 +35,7 @@ _CustomerSpecifications_
                                                              null);
     }
 
-_Note that contrary to calculated properties, metadata does not allow properties of another entity (using navigation properties)._  
+_Note that contrary to calculated properties, metadata do not allow properties of another entity (using navigation properties)._  
 
 Now, after a new [WAQS / Update Solution Generated Code](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W03-04.png) we are able to use these metadata in the client UI. Ex:  
 
