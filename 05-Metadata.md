@@ -35,6 +35,8 @@ _CustomerSpecifications_
                                                              null);
     }
 
+**To use metadata, you must use a static method name DefineMetadata are you have to use the Metadata class inside.**  
+
 _Note that contrary to calculated properties, metadata do not allow properties of another entity (using navigation properties)._  
 
 Now, after a new [WAQS / Update Solution Generated Code](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W03-04.png) we are able to use these metadata in the client UI. Ex:  
