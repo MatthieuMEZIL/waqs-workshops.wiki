@@ -30,7 +30,7 @@ Then update the class to use this code:
         {
             _context = context;
             _customerWindow = customerWindow;
-            LoadCustomer(customerId).ConfigureAwait(true);
+            LoadCustomerAsync(customerId).ConfigureAwait(true);
         }
 
         private Customer _customer;
@@ -44,7 +44,7 @@ Then update the class to use this code:
             }
         }
 
-        private async Task LoadCustomer(string customerId)
+        private async Task LoadCustomerAsync(string customerId)
         {
             Customer = await _context.Customers.AsAsyncQueryable().FirstOrDefault(c => c.Id == customerId).ExecuteAsync();
         }
