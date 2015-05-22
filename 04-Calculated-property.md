@@ -128,7 +128,7 @@ Then, in the CustomerViewModel, add the following code
         }
     }
 
-Rename the LoadCustomer method to Load.  
+Rename the LoadCustomerAsync method to LoadAsync.  
 
 In this method, we need to include the customer order and their details  
 
@@ -138,7 +138,7 @@ Then, to be able to select a product in the order details grid, we need to load 
 
 We can easily do it using this code  
 
-    private async Task Load(string customerId)
+    private async Task LoadAsync(string customerId)
     {
         Customer = await _context.Customers.AsAsyncQueryable().FirstOrDefault(c => c.Id == customerId).IncludeOrdersWithExpression(orders => orders.IncludeOrderDetails()).ExecuteAsync();
         await _context.Products.AsAsyncQueryable().IncludeCategory().ExecuteAsync();
