@@ -99,6 +99,14 @@ In the MainWindowViewModel, add a command to edit a customer
         }
     }
 
+And a Refresh method:  
+
+    public async Task RefreshAsync()
+    {
+        await LoadCustomersAsync();
+    }
+
+
 Then in the MainWindow, [add a Refresh button and add an edit button in the ListBox ItemTemplate](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop02/WAQSWorkshopClient/MainWindow.xaml).  
 
 
@@ -107,7 +115,7 @@ Last point, add this method to the MainWindow.xaml.cs. It will be called after c
     private async void RefreshClick(object sender, RoutedEventArgs e)
     {
         Cursor = Cursors.Wait;
-        await ((MainWindowViewModel)DataContext).LoadCustomersAsync();
+        await ((MainWindowViewModel)DataContext).RefreshAsync();
         Cursor = Cursors.Arrow;
     }
 
