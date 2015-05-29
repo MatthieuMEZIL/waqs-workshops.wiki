@@ -1,4 +1,3 @@
-* Optimization using DTO  
 * Validation  
 * PaginatedQuery  
 * ByStepQuery  
