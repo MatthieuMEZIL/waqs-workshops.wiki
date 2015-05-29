@@ -1,4 +1,3 @@
-* Validation  
 * PaginatedQuery  
 * ByStepQuery  
 * PropertyDescriptor  
