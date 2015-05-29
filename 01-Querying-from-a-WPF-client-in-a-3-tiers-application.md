@@ -28,6 +28,9 @@ We want to have this: a list of customer with the aggregation of their company n
 ![](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W01-07.png)  
 
 Add a new WPF project into the solution.  
+
+Set it as StartUp project (right click / Set as StartUp Project).  
+
 Then right click on this project / WAQS / WPF Client Generation  
 
 ![](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W01-03.png)  
