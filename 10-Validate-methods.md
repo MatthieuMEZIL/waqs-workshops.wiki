@@ -29,10 +29,6 @@ This method is very easy to write, read and understand.
 
 Then [Update solution generated code](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W03-04.png).
 
-Update the catch ErrorException in the CustomerWindowViewModel
-
-    System.Windows.MessageBox.Show(String.Join(Environment.NewLine, e.Errors.OrderByDescending(er => er.Criticity).Select(er => (er.ErrorInfo == null ? "" : (er.ErrorInfo.PropertyName + ": ")) + er.Message))); // this is not good for an MVVM point of view
-
 Now to test it, runs the client application twice and edit the same customer.  
 Select the same order.  
 Delete first part of order details in the first window and the last one in the second window.  
