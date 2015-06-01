@@ -3,4 +3,3 @@
 * Remove NuGet Powershell and move the logic to vsix
 * Allows code entities schema (without edmx)
 * Create a TypeScript client
-* Allows metadata service to avoid to need server solution when creating client one
