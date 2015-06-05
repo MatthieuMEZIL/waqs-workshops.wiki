@@ -126,21 +126,12 @@ In the same way, if you open many customer windows and save one of them, you wil
 
 **To avoid this, the easiest way is to use a specific context per window.**  
 
-For this, just add a factory in the MainWindowViewModel constructor and save it in a private field.  
+For this, we can use the ClientContextFactory class.  
 
-    private Func<INorthwindClientContext> _contextFactory;
-
-    public MainWindowViewModel(INorthwindClientContext context, Func<INorthwindClientContext> contextFactory) : base(context)
-    {
-        _context = context;
-        _contextFactory = contextFactory;
-    }
-
-_Don't worry about this new constructor parameter, it will be resolve by Unity._
-
-Then, on customerWindowViewModel instanciation, use the factory.  
-
-    var customerWindowViewModel = new CustomerWindowViewModel(_contextFactory(), ((CustomerInfo)c).Id, customerWindow);
+    var customerWindowViewModel = new CustomerWindowViewModel(
+        ClientContextFactory<INorthwindClientContext>.Create(), 
+        ((CustomerInfo)c).Id, 
+        customerWindow);
 
 Here we are. you can now update your customer and save changes.  
 
