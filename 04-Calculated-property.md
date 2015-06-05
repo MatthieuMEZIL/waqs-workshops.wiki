@@ -149,7 +149,7 @@ We can easily do it using this code
         get { return _context.Products; }
     }
 
-But it will be bad to load the whole products entities and the whole categories ones.  
+But loading the whole products entities and the whole categories ones is useless here.  
 
 BTW, categories contains an image and we just need the name.  
 
