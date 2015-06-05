@@ -1,7 +1,7 @@
+* QueryParallelization  
 * PaginatedQuery  
 * ByStepQuery  
 * PropertyDescriptor  
-* QueryParallelization  
 * MergeOption  
 * Cache query  
 * Polymorphism  
