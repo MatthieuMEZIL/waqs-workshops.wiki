@@ -1,4 +1,3 @@
-* PaginatedQuery  
 * ByStepQuery  
 * PropertyDescriptor  
 * MergeOption  
