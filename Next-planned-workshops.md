@@ -1,4 +1,3 @@
-* QueryParallelization  
 * PaginatedQuery  
 * ByStepQuery  
 * PropertyDescriptor  
