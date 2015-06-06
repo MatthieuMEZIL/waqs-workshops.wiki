@@ -47,8 +47,8 @@ From a WAQS LINQ query, you can call the ToPaginatedQuery method to get a query 
                     let fullName = p.FullName
                     orderby fullName, p.Id
                     select new Product { Id = p.Id, FullName = fullName })
-                    .ToPaginatedQuery(10, 
-                        callBack: () => NotifyPropertyChanged.RaisePropertyChanged(() => SelectedProduct)));
+                   .ToPaginatedQuery(10, 
+                       callBack: () => NotifyPropertyChanged.RaisePropertyChanged(() => SelectedProduct)));
             }
         }
 
