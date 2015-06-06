@@ -149,7 +149,9 @@ We can easily do it using this code
         get { return _context.Products; }
     }
 
-But loading the whole products entities and the whole categories ones is useless here.  
+Note that WAQS will do the relationship between products and order details itself, based on OrederDetail.ProductId foreign key.  
+
+This works fine but loading the whole products entities and the whole categories ones is useless here.  
 
 BTW, categories contains an image and we just need the name.  
 
