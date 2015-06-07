@@ -89,6 +89,6 @@ And the StopSearchCommand.
         }
     }
 
-And here we are.  
+And here you are.  
 
 You can find the solution [here](https://github.com/MatthieuMEZIL/waqs-workshops/tree/master/Workshop13).
