@@ -4,6 +4,10 @@ However, if you have thousands of products, the combobox is obviously not the be
 
 One solution for this is to use a paginated list.  
 
+In this workshop you will create this popup:  
+
+![](https://raw.githubusercontent.com/MatthieuMEZIL/waqs-workshops/Images/W12-01.png)
+
 WAQS also helps you with pagination.  
 
 So now you don't need to load products anymore in CustomerWindowViewModel. You just need to get the ProductFullName with OrderDetails.  
