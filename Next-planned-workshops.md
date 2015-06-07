@@ -1,4 +1,3 @@
-* ByStepQuery  
 * PropertyDescriptor  
 * MergeOption  
 * Cache query  
