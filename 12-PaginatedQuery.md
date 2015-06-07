@@ -19,9 +19,17 @@ So you can use this method:
         Customer = await _context.Customers.AsAsyncQueryable().FirstOrDefault(c => c.Id == customerId).IncludeOrdersWithExpression(orders => orders.IncludeOrderDetailsWithExpression(ods => ods.WithProductFullName()).WithHasInvoice()).ExecuteAsync();
     }
 
-Then update the CustomerWindow like [this](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop12/WAQSWorkshopClient/CustomerWindow.xaml).  
+Then update the CustomerWindow.xaml with [this xaml](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop12/WAQSWorkshopClient/CustomerWindow.xaml).  
 
-Create a ProductsWindow.xaml like [this](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop12/WAQSWorkshopClient/ProductsWindow.xaml).  
+Create a ProductsWindow.xaml using [this one](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop12/WAQSWorkshopClient/ProductsWindow.xaml).  
+
+_Note how easy it is to use pagination:_
+
+    <ListBox ItemsSource="{Binding ProductsPaginatedQuery.Items}"
+             DisplayMemberPath="FullName"
+             SelectedItem="{Binding SelectedProduct}" />
+    <controls:NavigationPanel Source="{Binding ProductsPaginatedQuery}"
+                              Grid.Row="1" />
 
 Add the SelectClick method on [ProductsWindow.xaml.cs](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop12/WAQSWorkshopClient/ProductsWindow.xaml.cs).  
 
