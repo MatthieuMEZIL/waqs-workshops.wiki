@@ -13,7 +13,7 @@ Indeed, you can call the method ToByStepQuery on WAQS LINQ queries.
 
 So in the workshop, you search products that contains a text set in a specific TextBox.  
 
-First, [update the ProductsWindow.xaml](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop13/WAQSWorkshopClient/ProductsWindow.xaml).  
+First, update the ProductsWindow.xaml with [this xaml](https://github.com/MatthieuMEZIL/waqs-workshops/blob/master/Workshop13/WAQSWorkshopClient/ProductsWindow.xaml).  
 
 Then replace the ProductsPaginatedQuery by this:  
 
