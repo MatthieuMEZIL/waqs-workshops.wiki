@@ -1,4 +1,4 @@
-In previous workshops, we use a combobox to select order details product.  
+In previous workshops, you use a combobox to select order details product.  
 
 However, if you have thousands of products, the combobox is obviously not the best control.  
 
@@ -98,7 +98,7 @@ Then you just have to show the ProductsWindow in the CustomerWindowViewModel fro
 
 Note that the button bound on the previous command is only visible when the Grid cell is on edit mode.  
 
-This works fine but it would be better if, when we edit an existing item, we open the ProductsWindow on the page that contains the current order detail product.  
+This works fine but it would be better if, when you edit an existing item, you open the ProductsWindow on the page that contains the current order detail product.  
 
 WAQS supports this scenario. 
 
@@ -106,7 +106,7 @@ So instead of calling
 
     ProductsPaginatedQuery.LoadPage();
 
-in the ProductsWindowViewModel constructor, we can use this code:  
+in the ProductsWindowViewModel constructor, you can use this code:  
 
     if (orderDetail.ProductId == 0)
     {
