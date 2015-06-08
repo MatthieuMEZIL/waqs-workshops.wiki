@@ -1,4 +1,3 @@
-* PropertyDescriptor  
 * MergeOption  
 * Cache query  
 * Polymorphism  
