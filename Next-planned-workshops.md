@@ -1,4 +1,3 @@
-* MergeOption  
 * Cache query  
 * Polymorphism  
 * Many models  
