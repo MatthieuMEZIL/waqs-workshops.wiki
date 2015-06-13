@@ -22,7 +22,7 @@ So in this scenario, we could use
 
     _context.Products.Where(p => p.FullName.Contains(fullNameSearch))
 
-However, in this case, it would be, of course, better to do this code (at the beginning of set of FullNameSearch in ProductsWindowViewModel) because we already have the collection  
+However, in this case, it would be, of course, better to do the following code (at the beginning of set of FullNameSearch in ProductsWindowViewModel) because we already have the collection  
 
     var previousFullNameSearch = _fullNameSearch;
     _fullNameSearch = value;
