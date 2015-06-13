@@ -18,7 +18,7 @@ In [workshop 13](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/13-ByStepQ
 
 If all products containing "a" are already loaded, you can use a cache query if you add a new character on your research.  
 
-So in this case, we could use  
+So in this scenario, we could use  
 
     _context.Products.Where(p => p.FullName.Contains(fullNameSearch))
 
