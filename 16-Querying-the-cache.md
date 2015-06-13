@@ -2,7 +2,7 @@ With most of the IQueryable providers such as LINQ To Entities, a query is execu
 
 This is transparent.  
 
-With IAsyncQueryable, the fact to call the server is more explicit because you have to call the Execute method we used in previous workshops.  
+With IAsyncQueryable, calling the server is more explicit because you have to call the Execute method we used in previous workshops.  
 
 However, it is something interesting to query the cache  
 * for performance reasons  
