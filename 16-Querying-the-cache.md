@@ -1,4 +1,6 @@
-With most of the IQueryable providers such as LINQ To Entities, a query is executed any time you need value (in a foreach, on aggregate methods, etc)  
+With most of the IQueryable providers such as LINQ To Entities, a query is executed any time you need a value (in a foreach, on aggregate methods, etc)  
+
+This is transparent.  
 
 With IAsyncQueryable, the fact to call the server is more explicit because you have to call the Execute method we used in previous workshops.  
 
