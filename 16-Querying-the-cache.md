@@ -4,7 +4,7 @@ This is transparent.
 
 With IAsyncQueryable, calling the server is more explicit because you have to call the Execute method we used in previous workshops.  
 
-However, it is something interesting to query the cache  
+However, using the cache is interesting  
 * for performance reasons  
 * to include added entities that are not existing in the server and so that cannot be returned by a server query  
 * to exclude deleted entities that are still existing in the server and so that can be returned by a server query  
