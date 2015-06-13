@@ -44,4 +44,4 @@ However, in this case, it would be, of course, better to do the following code (
         return;
     }
 
-As usual, you can get the code [here](https://github.com/MatthieuMEZIL/waqs-workshops/tree/master/Workshop16)
+As for other workshops, you can get the code [here](https://github.com/MatthieuMEZIL/waqs-workshops/tree/master/Workshop16)
