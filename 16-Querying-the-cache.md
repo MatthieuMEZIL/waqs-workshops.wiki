@@ -16,7 +16,7 @@ With WAQS, is you are not using the AsAsyncQueryable method on your entity set, 
 
 In [workshop 13](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/13-ByStepQuery) you created a way to search products by name with a ByStepQuery.  
 
-If all products containing "a" are already loaded, you can use a cache query if you add a new character to your research.  
+If all products containing "a" are already loaded, you can use a cache query if you add a new character on your research.  
 
 So in this case, we could use  
 
